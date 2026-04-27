@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/AppConfig"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-AppConfig",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-AppConfig"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.71-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "8635ffdec393e0a57f1cabae41114e0df7aa93c1d87c1d2b815338d0a9e47771"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "950937eb7b6e8c3ca38585d0997dc7e49256b59b11aecb8c6bd5e502078e199c"
+        }
+      ],
+      "purl": "pkg:rpm/perl-AppConfig@1.71-1",
+      "type": "library",
+      "version": "1.71-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1177027025ecb09ee64d9f9f255615c04db5e14f7536c344af632032eb887b0f"
+        }
+      ],
+      "name": "AppConfig-1.71.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/N/NE/NEILB/AppConfig-1.71.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "AppConfig-1.71.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/AppConfig"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-AppConfig",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-AppConfig"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.71-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "8635ffdec393e0a57f1cabae41114e0df7aa93c1d87c1d2b815338d0a9e47771"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "950937eb7b6e8c3ca38585d0997dc7e49256b59b11aecb8c6bd5e502078e199c"
+        }
+      ],
+      "purl": "pkg:rpm/perl-AppConfig@1.71-1",
+      "type": "library",
+      "version": "1.71-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
